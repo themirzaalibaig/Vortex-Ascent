@@ -650,7 +650,7 @@ copies or substantial portions of the Software.
 
 ---
 
-<p><strong>Made with ❤️ by <a href="https://github.com/AliBaig102">Mirza Ali Baig</a></strong></p>
+<p><strong>Made with ❤️ by <a href="https://www.themirzaalibaig.com">Mirza Ali Baig</a></strong></p>
 <p><em>© 2025 Vortex Ascent. All rights reserved.</em></p>
 
 <br>
